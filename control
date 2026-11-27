@@ -1,0 +1,9 @@
+Package: com.gilshahar7.raisetoanswer
+Name: RaiseToAnswer
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Answer incoming calls by raising the phone to your ear.
+Maintainer: gilshahar7
+Author: gilshahar7
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader

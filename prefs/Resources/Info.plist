@@ -1,0 +1,11 @@
+{
+    CFBundleDevelopmentRegion = en;
+    CFBundleExecutable = RaiseToAnswerPrefs;
+    CFBundleIdentifier = "com.gilshahar7.raisetoanswerprefs";
+    CFBundleInfoDictionaryVersion = "6.0";
+    CFBundleName = RaiseToAnswerPrefs;
+    CFBundlePackageType = BNDL;
+    CFBundleShortVersionString = "1.0";
+    CFBundleVersion = "1.0";
+    NSPrincipalClass = RTARootListController;
+}

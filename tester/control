@@ -1,0 +1,8 @@
+Package: com.gilshahar7.rtacalltester
+Name: RTACallTester
+Version: 1.0
+Architecture: iphoneos-arm
+Description: Rings a fake CallKit call for testing RaiseToAnswer.
+Maintainer: gilshahar7
+Author: gilshahar7
+Section: Development
